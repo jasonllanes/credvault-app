@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/credvault-app/static/css/main.9c86156f.css",
-    "main.js": "/credvault-app/static/js/main.35a6c512.js",
+    "main.js": "/credvault-app/static/js/main.5b23e971.js",
     "static/js/453.1096a518.chunk.js": "/credvault-app/static/js/453.1096a518.chunk.js",
     "index.html": "/credvault-app/index.html",
     "main.9c86156f.css.map": "/credvault-app/static/css/main.9c86156f.css.map",
-    "main.35a6c512.js.map": "/credvault-app/static/js/main.35a6c512.js.map",
+    "main.5b23e971.js.map": "/credvault-app/static/js/main.5b23e971.js.map",
     "453.1096a518.chunk.js.map": "/credvault-app/static/js/453.1096a518.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.9c86156f.css",
-    "static/js/main.35a6c512.js"
+    "static/js/main.5b23e971.js"
   ]
 }
